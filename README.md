@@ -8,7 +8,6 @@ It uses:
 - `vitefu`
 - a tiny workspace package graph
 - no Astro
-- no LightNet
 
 ## Run
 
