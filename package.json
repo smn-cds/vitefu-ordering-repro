@@ -1,0 +1,14 @@
+{
+  "name": "vitefu-ordering-repro",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "vitefu": "1.1.2"
+  }
+}

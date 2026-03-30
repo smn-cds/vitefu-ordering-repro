@@ -1,0 +1,9 @@
+{
+  "name": "app",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "framework-a": "1.0.0",
+    "framework-b": "1.0.0"
+  }
+}

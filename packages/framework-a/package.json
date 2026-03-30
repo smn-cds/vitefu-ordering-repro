@@ -1,0 +1,8 @@
+{
+  "name": "framework-a",
+  "version": "1.0.0",
+  "dependencies": {
+    "leaf-alpha": "1.0.0",
+    "leaf-beta": "1.0.0"
+  }
+}

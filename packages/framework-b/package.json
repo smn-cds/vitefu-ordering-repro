@@ -1,0 +1,8 @@
+{
+  "name": "framework-b",
+  "version": "1.0.0",
+  "dependencies": {
+    "leaf-gamma": "1.0.0",
+    "leaf-delta": "1.0.0"
+  }
+}
